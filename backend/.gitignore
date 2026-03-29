@@ -1,0 +1,22 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+
+# Env
+.env*
+
+# Build
+build/
+
+# Temp
+*.tmp
